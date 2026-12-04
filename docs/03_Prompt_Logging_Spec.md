@@ -48,7 +48,7 @@ Mục tiêu: **tự động** ghi lại các prompt bạn gửi cho AI coding to
 | `tool` | ✓ | `claude-code`, `cursor`, `codex-cli`, `copilot`, `chatgpt`, … |
 | `capture_method` | ✓ | `hook` (tool gọi logger trước khi gửi), `wrapper` (bạn gửi prompt qua wrapper), `import` (import từ lịch sử session) |
 | `session_id` |  | ID session hoặc conversation nếu tool cung cấp |
-| `task` | ✓ | Mã feature `F01`–`F08`, `P1-xx`, hoặc `untagged`. Lấy từ `[Fxx]` ở đầu prompt; nếu không có thì lấy từ tên branch |
+| `task` | ✓ | Mã feature `F01`–`F08`, `P1-xx`, `F00` (việc chung: phân tích đề, setup, deploy, tài liệu) hoặc `untagged`. Lấy từ `[Fxx]` ở đầu prompt; nếu không có thì lấy từ tên branch |
 | `kind` | ✓ | `feat`, `fix`, `test`, `refactor`, `docs`, `chore`, `deploy`, `plan`, `other`. Lấy từ tiền tố của branch |
 | `branch`, `git_head` | ✓ | Branch và commit lúc gửi prompt. Dùng để nối prompt với code |
 | `prompt` | ✓ | Nội dung prompt **sau khi đã redact** |
@@ -60,11 +60,13 @@ Mục tiêu: **tự động** ghi lại các prompt bạn gửi cho AI coding to
 
 Logger chọn `task` theo thứ tự ưu tiên:
 
-1. Tiền tố trong prompt: `[F03] …` hoặc `[P1-02] …`.
-2. Mã trong tên branch: `feat/F03-create-booking` cho ra `F03`.
+1. Tiền tố trong prompt: `[F03] …`, `[P1-02] …` hoặc `[F00] …`.
+2. Mã trong tên branch: `feat/F03-create-booking` cho ra `F03`, `plan/F00-analysis` cho ra `F00`.
 3. Nếu không có cả hai thì là `untagged`.
 
 `kind` lấy từ tiền tố của branch (`feat/`, `fix/`, `test/`…), hoặc từ `[F03][fix]` ghi trong prompt.
+
+`F00` dành cho việc không thuộc feature nào: phân tích đề, lập kế hoạch, setup project, deploy, viết tài liệu. Prompt `F00` không bị tính là `untagged`, nhưng cũng không được dùng để gom prompt của một feature cụ thể.
 
 👉 Làm mỗi feature trên một branch riêng thì bạn **không cần gõ tag thủ công**.
 

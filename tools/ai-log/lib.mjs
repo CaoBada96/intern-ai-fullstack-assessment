@@ -6,7 +6,7 @@ import path from 'node:path';
 
 export const SCHEMA_VERSION = 1;
 export const GENESIS_HASH = '0'.repeat(64);
-export const TASK_RE = /\b(F0[1-8]|P1-\d{2})\b/i;
+export const TASK_RE = /\b(F0[0-8]|P1-\d{2})\b/i;
 export const KINDS = ['feat', 'fix', 'test', 'refactor', 'docs', 'chore', 'deploy', 'plan', 'other'];
 
 /** JSON.stringify with recursively sorted keys and no whitespace. */
@@ -57,7 +57,7 @@ export function isoNow(date = new Date()) {
 /** Derive {task, kind} from a prompt prefix like "[F03][fix] ..." or from the branch name. */
 export function deriveTask(prompt, branch) {
   const head = (prompt || '').slice(0, 40);
-  const prefix = head.match(/^\s*\[(F0[1-8]|P1-\d{2})\](?:\s*\[([a-z]+)\])?/i);
+  const prefix = head.match(/^\s*\[(F0[0-8]|P1-\d{2})\](?:\s*\[([a-z]+)\])?/i);
   let task = prefix ? prefix[1].toUpperCase() : null;
   let kind = prefix && prefix[2] && KINDS.includes(prefix[2].toLowerCase()) ? prefix[2].toLowerCase() : null;
   if (!task && branch) {

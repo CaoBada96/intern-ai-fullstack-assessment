@@ -2,7 +2,10 @@ openapi: 3.0.3
 info:
   title: flash-sale — minimal required contract
   version: "1.0"
-  description: Response thành công bọc trong { "data": ... }; lỗi theo { "error": { code, message, details } }.
+  description: |
+    Contract tối thiểu bắt buộc. Có thể thêm endpoint/trường khác, nhưng KHÔNG được đổi đường dẫn,
+    tên trường hay ý nghĩa status code dưới đây.
+    Response thành công bọc trong { "data": ... }; lỗi theo { "error": { code, message, details } }.
 paths:
   /api/health:
     get:
