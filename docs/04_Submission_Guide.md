@@ -48,7 +48,7 @@ git push origin main --tags
 
 ## 3. Nộp bài
 
-Không cần điền form. Sau khi push tag `submission`, **nhắn một tin cho reviewer** trên kênh chat được cung cấp lúc kickoff, theo mẫu:
+Không cần điền form. Sau khi push tag `submission`, **nhắn một tin cho reviewer** trên kênh chat được cung cấp khi nhận đề, theo mẫu:
 
 ```text
 [Nộp bài] Nguyễn Văn A — sports-court

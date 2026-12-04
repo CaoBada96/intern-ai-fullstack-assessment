@@ -129,7 +129,7 @@ node tools/ai-log/log-prompt.mjs --tool chatgpt --capture wrapper --raw --copy
 Cách này phụ thuộc vào kỷ luật của bạn, nên **độ tin cậy thấp hơn hook**. Hãy ghi rõ giới hạn trong `AI_USAGE.md`.
 
 ### 6.5 Tự xây giải pháp khác
-Được phép, miễn là output đúng schema ở mục 2, có hash chain, và **demo được trong buổi live**.
+Được phép, miễn là output đúng schema ở mục 2, có hash chain, và **demo lại được ở vòng phỏng vấn**.
 
 ## 7. `AI_USAGE.md` phải có
 

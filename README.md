@@ -10,7 +10,7 @@
 
 | File | Nội dung |
 |---|---|
-| [`docs/01_Brief.md`](docs/01_Brief.md) | Đề chung: timeline, F01–F08, deploy, deliverables, live review, cách đánh giá |
+| [`docs/01_Brief.md`](docs/01_Brief.md) | Đề chung: timeline, F01–F08, deploy, deliverables, hai vòng đánh giá |
 | [`docs/02_Rules_and_Conventions.md`](docs/02_Rules_and_Conventions.md) | Convention theo stack, API, migration, seed, git, test, security |
 | [`docs/03_Prompt_Logging_Spec.md`](docs/03_Prompt_Logging_Spec.md) | Schema prompt log, cách cài logger cho từng tool, redaction |
 | [`docs/04_Submission_Guide.md`](docs/04_Submission_Guide.md) | `assessment.json`, tag `submission`, cách nhắn nộp bài, checklist |
@@ -34,4 +34,4 @@ Code của bạn đặt ở root theo đúng convention của framework bạn ch
 
 > **Không có sẵn `AGENTS.md`/`CLAUDE.md`.** Tự viết file instructions riêng cho project là một phần của bài thi.
 
-Có câu hỏi về đề? Hỏi qua kênh được cung cấp lúc kickoff. Câu trả lời sẽ được đưa vào FAQ chung cho mọi ứng viên.
+Có câu hỏi về đề? Hỏi qua kênh chat được cung cấp khi nhận đề. Câu trả lời sẽ được đưa vào FAQ chung cho mọi ứng viên.

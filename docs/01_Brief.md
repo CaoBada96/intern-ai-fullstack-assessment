@@ -2,7 +2,7 @@
 
 **Phiên bản:** 2.0  
 **Đối tượng:** Ứng viên intern  
-**Hình thức:** Take-home 2–3 ngày + buổi review live 60 phút  
+**Hình thức:** Vòng 1: làm bài online 2–3 ngày rồi nộp. Vòng 2: phỏng vấn, chỉ dành cho bài đạt vòng 1.  
 **Chính sách AI:** Được phép và **khuyến khích** dùng công cụ AI coding.
 
 ---
@@ -24,11 +24,11 @@ Bạn sẽ xây dựng một web app nhỏ nhưng **hoàn chỉnh và đã deplo
 
 | Mốc | Thời điểm | Yêu cầu |
 |---|---|---|
-| T0 | Nhận đề | Nhận track, link starter kit, giờ bắt đầu/deadline chính thức |
-| T0 + 20' | Kickoff call (online) | Cài prompt logger **trước prompt đầu tiên**, chứng minh log hoạt động, hỏi đáp đề |
+| T0 | Nhận đề | Nhận track, link repo template, giờ bắt đầu/deadline chính thức, kênh chat. Tự tạo repo và **cài prompt logger trước prompt đầu tiên** (`docs/00_Starter_Kit_Setup.md`) |
 | **T0 + 4h** | **Mốc bắt buộc** | Commit + push `PLAN.md` (phân tích yêu cầu, giả định, kế hoạch) |
 | T0 + 2–3 ngày | Deadline | Push code, tag `submission`, nhắn GitHub URL + domain cho reviewer |
-| Sau deadline | Review live 60' | Demo, giải thích code, live prompt test, change request bằng AI |
+| Sau deadline | Kết quả vòng 1 | Bài được chấm qua repo, bản deploy và prompt log. Bạn nhận thông báo **đạt / không đạt** |
+| Nếu đạt | Vòng 2: phỏng vấn | Thời gian và nội dung sẽ được báo khi mời |
 
 Câu hỏi làm rõ đề gửi qua kênh chung. Câu trả lời sẽ được công bố trong FAQ cho **tất cả** ứng viên. Nếu không nhận được câu trả lời kịp, hãy tự đưa ra giả định hợp lý và ghi lại trong `PLAN.md`.
 
@@ -124,19 +124,18 @@ Ghi kết quả vào `TEST_RESULTS.md` theo dạng **kịch bản → kỳ vọn
 - Migrate từ DB rỗng + seed chạy 2 lần.
 - Một đoạn code AI sinh ra phải sửa: lỗi gì, sửa thế nào, test nào chứng minh.
 
-## 10. Buổi review live (60 phút)
+## 10. Hai vòng đánh giá
 
-Buổi review live là **bắt buộc** và có trọng số lớn nhất. Bài làm tốt nhưng **không giải thích được code của chính mình** thì **không đạt**, dù website chạy tốt tới đâu. Hãy chuẩn bị để:
+**Vòng 1: chấm bài online.** Không có buổi gặp nào. Mọi đánh giá dựa trên những gì bạn nộp: repo và lịch sử commit, bản deploy, prompt log, tài liệu (`PLAN.md`, `AI_USAGE.md`, `TEST_RESULTS.md`, `DECISIONS.md`, `README.md`). Vì vậy tài liệu phải tự giải thích được, người chấm không thể hỏi lại bạn.
 
-- Demo một luồng end-to-end trên **bản đã deploy**.
-- Gửi một prompt có mã do reviewer đưa ra và cho thấy log được ghi tự động.
-- Giải thích cách bạn ngăn vi phạm invariant khi có request song song.
-- Giải thích một đoạn code do reviewer chọn.
-- **Dùng AI** để làm một yêu cầu thay đổi nhỏ ngay tại buổi review, rồi nói rõ cần test lại những gì.
+**Vòng 2: phỏng vấn** (chỉ khi đạt vòng 1). Nội dung cụ thể sẽ được báo khi mời. Bạn sẽ làm việc trên chính bài đã nộp, nên hãy:
+
+- Giữ bản deploy chạy cho tới khi có kết quả vòng 1 (ít nhất 7 ngày sau deadline); nếu đạt, giữ tới hết buổi phỏng vấn. Giữ nguyên máy và tool AI đã cài logger.
+- Hiểu code của chính mình. Bài tốt nhưng **không giải thích được code của chính mình** thì **không đạt**, dù website chạy tốt tới đâu.
 
 ## 11. Đánh giá
 
-Đánh giá theo 7 nhóm (trọng số lớn nhất: hiểu code và testing): phân tích yêu cầu; môi trường AI; chất lượng và khả năng truy vết prompt; giải quyết vấn đề với AI; hiểu code và nền tảng kỹ thuật; testing và kiểm chứng; deploy và ownership. **Số lượng tính năng không quyết định kết quả.** Hidden test và ngưỡng chấm chi tiết được giữ kín.
+Đánh giá theo 7 nhóm (trọng số lớn nhất: hiểu code và testing). Vòng 1 chấm tất cả các nhóm dựa trên bài nộp; vòng 2 xác nhận lại phần hiểu code và cách dùng AI: phân tích yêu cầu; môi trường AI; chất lượng và khả năng truy vết prompt; giải quyết vấn đề với AI; hiểu code và nền tảng kỹ thuật; testing và kiểm chứng; deploy và ownership. **Số lượng tính năng không quyết định kết quả.** Hidden test và ngưỡng chấm chi tiết được giữ kín.
 
 **Bị loại ngay nếu:** làm giả hoặc chỉnh sửa prompt log, commit secret hay dữ liệu cá nhân thật, hoặc nhờ người khác làm bài.
 
